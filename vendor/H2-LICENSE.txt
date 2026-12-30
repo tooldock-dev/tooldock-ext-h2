@@ -1,0 +1,7 @@
+H2 Database Engine (h2-2.3.232.jar)
+Licensed under the Mozilla Public License Version 2.0 (MPL 2.0)
+or the Eclipse Public License Version 1.0 (EPL 1.0).
+
+Source and full license texts:
+https://www.h2database.com/html/license.html
+https://github.com/h2database/h2database

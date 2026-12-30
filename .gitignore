@@ -1,0 +1,5 @@
+node_modules/
+dist/
+*.tbx
+.DS_Store
+tooldock-signing-key*.pem
